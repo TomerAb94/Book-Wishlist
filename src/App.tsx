@@ -1,9 +1,9 @@
-
+import { BookIndex } from "./pages/BookIndex"
 
 export function App() {
   return (
     <>
-      <h1>Book Wishlist App</h1>
+      <BookIndex />
     </>
   )
 }
